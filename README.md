@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 About
+## About
 
 **Rainforest Explorer** is a full-stack web application designed to visualize and explore rainforest ecosystems through an engaging and interactive interface.
 
