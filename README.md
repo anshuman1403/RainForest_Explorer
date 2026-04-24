@@ -1,6 +1,6 @@
 ## 🌿 Rainforest Explorer (Interactive Web App)
 
-> An interactive rainforest exploration platform featuring dynamic visuals, biodiversity data, and an immersive UI experience.
+> An interactive Rainforest Exploration platform featuring dynamic visuals, biodiversity data, and an immersive UI experience.
 
 ---
 
@@ -11,8 +11,8 @@
 - 🌍 Interactive **forest map**
 - 🐾 Clickable bubbles for **animals, terrains, and biodiversity**
 - 🎨 Dynamic homepage with **animated forest background**
-- 🖱️ Background movement responds to **cursor motion** for immersion
-- 🗄️ Data-driven content powered by a backend database
+- 🖱️ Background movement Responds to **cursor motion** for immersion
+- 🗄️ Data-driven content Powered by a backend database
 
 ---
 
